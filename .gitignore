@@ -1,0 +1,24 @@
+Generated audit reports & retry lists (Prevent leaking internal hosts/IPs)
+esxi_cert_report_.csv
+failed_hosts_.txt
+hosts.txt
+*.csv
+Sensitive credentials & certificates
+*.pem
+*.key
+.crt
+.env
+.env.
+Python cache & virtual environments
+pycache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
