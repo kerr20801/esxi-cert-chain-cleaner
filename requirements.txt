@@ -1,0 +1,3 @@
+# Only required for --apply mode (SSH remediation).
+# Dry-run (--dry-run) mode uses Python standard library only.
+paramiko>=3.0.0
